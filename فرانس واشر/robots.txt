@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://abolfazldonyamalipour-art.github.io/france-washers/sitemap.xml

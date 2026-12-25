@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>واشر سرسیلندر پارس | کیفیت اورجینال</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;700;900&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark: #111111;
+      --bg-darker: #0a0a0a;
+      --bg-card: #181818;
+      --bg-img: #1f1f1f;
+      --primary-red: #dc2626;
+      --primary-red-hover: #b91c1c;
+      --bright-red: #ff3b3b;
+      --text-white: #ffffff;
+      --text-gray: #a3a3a3;
+      --border-dark: #2a2a2a;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Vazirmatn', sans-serif; }
+    body { background: var(--bg-darker); color: var(--text-white); line-height: 1.8; font-size: 16px; }
+    a { text-decoration: none; color: inherit; }
+
+    /* ================= هدر بالایی ================= */
+    .top-header {
+      background: var(--bg-dark);
+      color: var(--text-white);
+      padding: 15px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #222;
+    }
+
+    .logo-area { display: flex; align-items: center; gap: 15px; }
+    .logo-icon { font-size: 40px; color: var(--text-white); position: relative; }
+    .logo-icon::after {
+      content: '\f013'; font-family: 'Font Awesome 6 Free'; font-weight: 900;
+      position: absolute; top: -5px; left: -10px; font-size: 20px; color: var(--primary-red);
+    }
+    .logo-text h1 { font-size: 22px; font-weight: 900; line-height: 1.2; }
+    .logo-text span { font-size: 12px; color: var(--text-gray); font-weight: 300; }
+
+    .header-middle { display: flex; align-items: center; gap: 20px; flex: 1; justify-content: center; }
+    .search-box {
+      background: #222; border-radius: 5px; padding: 10px 15px;
+      display: flex; align-items: center; width: 100%; max-width: 400px;
+      border: 1px solid #333;
+    }
+    .search-box input { background: none; border: none; color: white; outline: none; width: 100%; font-family: inherit; }
+    .search-box i { color: var(--text-gray); margin-right: 10px; }
+
+    .phone-number { display: flex; align-items: center; gap: 10px; color: white; font-weight: bold; font-size: 18px; white-space: nowrap; }
+    .phone-number i { color: var(--primary-red); font-size: 22px; }
+
+    .header-actions { display: flex; gap: 15px; }
+    .btn-header {
+      padding: 8px 20px; border-radius: 5px; font-size: 14px; font-weight: bold;
+      display: flex; align-items: center; gap: 8px; cursor: pointer; transition: 0.3s;
+    }
+    .btn-outline { border: 1px solid #444; color: white; background: transparent; }
+    .btn-outline:hover { border-color: var(--primary-red); background: rgba(220,38,38,0.15); }
+    .btn-red { background: var(--primary-red); color: white; border: none; }
+    .btn-red:hover { background: var(--primary-red-hover); }
+
+    /* ================= منوی اصلی ================= */
+    .main-nav {
+      background: var(--bg-darker);
+      padding: 0 5%;
+      display: flex;
+      justify-content: center;
+      border-bottom: 2px solid var(--primary-red);
+    }
+    .main-nav ul { list-style: none; display: flex; }
+    .main-nav li a {
+      display: block; color: var(--text-gray); padding: 18px 25px;
+      font-weight: 700; font-size: 16px; transition: 0.3s;
+    }
+    .main-nav li a:hover, .main-nav li a.active {
+      color: white; background: var(--primary-red);
+    }
+
+    /* ================= هیرو ================= */
+    .hero {
+      background: linear-gradient(to left, rgba(10,10,10,0.85) 40%, rgba(10,10,10,0.96)),
+        url('https://images.unsplash.com/photo-1580273916550-e323be2ae537?q=80&w=1920&auto=format&fit=crop') center/cover;height: 550px;
+      display: flex;
+      align-items: center;
+      padding: 0 8%;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: ''; position: absolute; bottom: 0; right: 0; width: 100%; height: 50%;
+      background: linear-gradient(135deg, transparent 20%, rgba(220,38,38,0.12) 20%, rgba(220,38,38,0.35) 100%);
+      clip-path: polygon(0 100%, 100% 0, 100% 100%);
+      pointer-events: none;
+    }
+    .hero-content { color: white; max-width: 600px; position: relative; z-index: 2; }
+    .hero-content h2 { font-size: 48px; font-weight: 900; line-height: 1.3; margin-bottom: 20px; }
+    .hero-content h2 span { color: var(--primary-red); display: block; }
+    .hero-content p { font-size: 18px; color: #ddd; margin-bottom: 30px; }
+    .hero-btn {
+      background: var(--primary-red); color: white; padding: 12px 30px; border-radius: 5px;
+      font-weight: bold; font-size: 16px; display: inline-flex; align-items: center; gap: 10px;
+      transition: 0.3s;
+    }
+    .hero-btn:hover { background: var(--primary-red-hover); transform: translateX(-5px); }
+
+    /* ================= ویژگی‌ها ================= */
+    .features-bar {
+      background: #050505;
+      display: flex;
+      justify-content: space-around;
+      padding: 25px 5%;
+      flex-wrap: wrap;
+      border-bottom: 1px solid #222;
+      border-top: 1px solid #1a1a1a;
+    }
+    .feature-item { display: flex; align-items: center; gap: 15px; color: white; margin: 10px 0; }
+    .feature-item i { font-size: 35px; color: var(--primary-red); }
+    .feature-item h4 { font-size: 16px; font-weight: bold; margin-bottom: 2px; color: #fff; }
+    .feature-item p { font-size: 12px; color: var(--text-gray); }
+
+    /* ================= محصولات (مشکی و قرمز) ================= */
+    .products-section {
+      padding: 80px 5%;
+      background: radial-gradient(circle at top center, rgba(220,38,38,0.14), #0d0d0d 55%, #0a0a0a 100%);
+    }
+    .section-header { text-align: center; margin-bottom: 50px; position: relative; }
+    .section-header h2 {
+      font-size: 32px;
+      font-weight: 900;
+      color: #ffffff;
+      display: inline-block;
+      position: relative;
+      padding-bottom: 10px;
+    }
+    .section-header h2::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      right: 50%;
+      transform: translateX(50%);
+      width: 70px;
+      height: 4px;
+      background: var(--primary-red);
+      border-radius: 4px;
+    }
+    .section-header::before, .section-header::after {
+      content: ''; position: absolute; top: 45%; width: 18%; height: 1px;
+      background: linear-gradient(to left, transparent, rgba(220,38,38,0.6));
+    }
+    .section-header::before { right: 5%; }
+    .section-header::after { left: 5%; transform: scaleX(-1); }
+
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .product-card {
+      background: var(--bg-card);
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border-dark);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.6);
+      transition: 0.3s;
+      display: flex;
+      flex-direction: column;
+    }
+    .product-card:hover {
+      transform: translateY(-8px);
+      border-color: var(--primary-red);
+      box-shadow: 0 15px 35px rgba(220,38,38,0.28);
+    }
+
+    /* ====== قاب عکس محصول (دارک + قرمز) ====== */
+    .product-img-wrap {
+      width: 100%;
+      height: 220px;
+      background: linear-gradient(135deg, #242424 0%, #141414 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+      border-bottom: 2px solid rgba(220,38,38,0.4);
+    }
+
+    /* اگر عکس داخل images گذاشتید، این نمایش داده می‌شه */
+    .product-img-wrap img {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      background: #181818;
+    }
+    /* آیکون پیش‌فرض وقتی عکس نیست */
+    .fallback-icon {
+      position: absolute;
+      z-index: 1;
+      font-size: 90px;
+      color: rgba(220, 38, 38, 0.85);
+      text-shadow: 0 0 25px rgba(220,38,38,0.45);
+      transition: transform 0.4s;
+    }
+    .product-card:hover .fallback-icon {
+      transform: rotate(45deg) scale(1.08);
+    }
+
+    .product-info {
+      padding: 22px 20px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .product-info h3 {
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 12px;
+      color: #ffffff;
+      min-height: 50px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      line-height: 1.6;
+    }
+
+    /* جای قیمت */
+    .product-info .price {
+      color: var(--bright-red);
+      font-weight: 800;
+      font-size: 17px;
+      margin-bottom: 18px;
+      display: inline-block;
+      padding: 4px 14px;
+      border-radius: 6px;
+      background: rgba(220,38,38,0.12);
+      border: 1px dashed rgba(220,38,38,0.45);
+    }
+    .product-info .price.empty {
+      color: #9ca3af;
+      font-weight: 500;
+      font-size: 14px;
+      background: rgba(255,255,255,0.04);
+      border: 1px dashed #444;
+    }
+
+    .product-info .btn-buy {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      padding: 11px;
+      border-radius: 8px;
+      background: linear-gradient(135deg, var(--primary-red), #991b1b);
+      color: white;
+      font-weight: 700;
+      font-size: 14px;
+      transition: 0.3s;
+      margin-top: auto;
+      box-shadow: 0 4px 12px rgba(220,38,38,0.3);
+    }
+    .product-info .btn-buy:hover {
+      background: linear-gradient(135deg, #ef4444, var(--primary-red));
+      box-shadow: 0 6px 18px rgba(220,38,38,0.5);
+    }
+
+    /* ================= فوتر ================= */
+    footer {
+      background: var(--bg-dark);
+      color: var(--text-gray);
+      text-align: center;
+      padding: 40px 20px;
+      border-top: 3px solid var(--primary-red);
+    }
+    footer strong { color: white; }
+    .social-icons { margin-top: 20px; display: flex; justify-content: center; gap: 15px; }
+    .social-icons a {
+      display: flex; align-items: center; justify-content: center;
+      width: 42px; height: 42px; background: #222; border-radius: 50%; color: white;
+      transition: 0.3s; border: 1px solid #333;
+    }
+    .social-icons a:hover { background: var(--primary-red); border-color: var(--primary-red); }
+
+    @media (max-width: 900px) {
+      .top-header { flex-direction: column; gap: 15px; }
+      .header-middle { width: 100%; flex-direction: column; }
+      .search-box { max-width: 100%; }
+      .main-nav ul { flex-wrap: wrap; justify-content: center; }
+      .hero { height: auto; padding: 80px 5%; }
+      .hero-content h2 { font-size: 34px; }
+      .features-bar { flex-direction: column; align-items: flex-start; }
+      .section-header::before, .section-header::after { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- هدر بالایی -->
+<div class="top-header">
+  <div class="logo-area">
+    <div class="logo-icon"><i class="fa-solid fa-gear fa-spin" style="animation-duration: 8s;"></i></div>
+    <div class="logo-text">
+      <h1>فرانس واشر</h1>
+      <span>کیفیت، دوام، اعتماد</span>
+    </div>
+  </div>
+
+  <div class="header-middle">
+    <div class="search-box">
+      <i class="fa-solid fa-magnifying-glass"></i>
+      <input type="text" placeholder="جستجو در محصولات...">
+    </div>
+    <div class="phone-number">
+      <i class="fa-solid fa-phone-volume"></i>
+      <span>۰۹۱۴۴۶۲۷۰۵۹</span>
+    </div>
+  </div>
+
+  <div class="header-actions">
+    <button class="btn-header btn-red"><i class="fa-solid fa-cart-shopping"></i> سبد خرید</button>
+  </div>
+</div>
+<!-- منوی اصلی -->
+<div class="main-nav">
+  <ul>
+    <li><a href="#" class="active">صفحه اصلی</a></li>
+    <li><a href="#products">محصولات</a></li>
+    <li><a href="#about">درباره ما</a></li>
+    <li><a href="#contact">تماس با ما</a></li>
+  </ul>
+</div>
+
+<!-- هیرو -->
+<div class="hero">
+  <div class="hero-content">
+    <h2>واشر سرسیلندر <span>با بالاترین کیفیت</span></h2>
+    <p>عملکرد بهتر موتور، عمر طولانی‌تر خودرو. تضمین اصالت و مقاومت در برابر حرارت و فشار بالا.</p>
+    <a href="#products" class="hero-btn">مشاهده محصولات <i class="fa-solid fa-arrow-left"></i></a>
+  </div>
+</div>
+
+<!-- ویژگی‌ها -->
+<div class="features-bar">
+  <div class="feature-item">
+    <i class="fa-solid fa-headset"></i>
+    <div>
+      <h4>پشتیبانی حرفه‌ای</h4>
+      <p>پاسخگویی سریع و مطمئن</p>
+    </div>
+  </div>
+  <div class="feature-item">
+    <i class="fa-solid fa-truck-fast"></i>
+    <div>
+      <h4>ارسال سریع</h4>
+      <p>به سراسر کشور</p>
+    </div>
+  </div>
+  <div class="feature-item">
+    <i class="fa-solid fa-gears"></i>
+    <div>
+      <h4>دوام و ماندگاری بالا</h4>
+      <p>مقاومت در برابر حرارت و فشار</p>
+    </div>
+  </div>
+  <div class="feature-item">
+    <i class="fa-solid fa-shield-halved"></i>
+    <div>
+      <h4>تضمین کیفیت</h4>
+      <p>تولید مطابق استاندارد جهانی</p>
+    </div>
+  </div>
+</div>
+
+<!-- محصولات -->
+<div class="products-section" id="products">
+  <div class="section-header">
+    <h2>محصولات ما</h2>
+  </div>
+
+  <div class="products-grid">
+
+    <!-- ۱ -->
+    <div class="product-card">
+      <div class="product-img-wrap">
+        <img src="images/peugeot-206-tip2.jpg" alt="واشر سرسیلندر پژو ۲۰۶ تیپ ۲" onerror="this.remove()">
+        <i class="fa-solid fa-gear fallback-icon"></i>
+      </div>
+      <div class="product-info">
+        <h3>واشر سرسیلندر پژو ۲۰۶ تیپ ۲</h3>
+        <span class="price empty">قیمت: —</span>
+        <a href="https://wa.me/989144627059" class="btn-buy" target="_blank"><i class="fa-brands fa-whatsapp"></i> ثبت سفارش (واتساپ)</a>
+      </div>
+    </div>
+
+    <!-- ۲ -->
+    <div class="product-card">
+      <div class="product-img-wrap">
+        <img src="images/peugeot-206-tip5.jpg" alt="واشر سرسیلندر پژو ۲۰۶ تیپ ۵" onerror="this.remove()">
+        <i class="fa-solid fa-gear fallback-icon"></i>
+      </div>
+      <div class="product-info">
+        <h3>واشر سرسیلندر پژو ۲۰۶ تیپ ۵</h3>
+        <span class="price empty">قیمت: —</span>
+        <a href="https://wa.me/989144627059" class="btn-buy" target="_blank"><i class="fa-brands fa-whatsapp"></i> ثبت سفارش (واتساپ)</a>
+      </div>
+    </div>
+
+    <!-- ۳ -->
+    <div class="product-card">
+      <div class="product-img-wrap">
+        <img src="images/peugeot-207.jpg" alt="واشر سرسیلندر پژو ۲۰۷" onerror="this.remove()">
+        <i class="fa-solid fa-gear fallback-icon"></i>
+      </div>
+      <div class="product-info">
+        <h3>واشر سرسیلندر پژو ۲۰۷</h3>
+        <span class="price empty">قیمت: —</span>
+        <a href="https://wa.me/989144627059" class="btn-buy" target="_blank"><i class="fa-brands fa-whatsapp"></i> ثبت سفارش (واتساپ)</a>
+      </div>
+    </div>
+
+    <!-- ۴ -->
+    <div class="product-card">
+      <div class="product-img-wrap">
+        <img src="images/peugeot-405.jpg" alt="واشر سرسیلندر پژو ۴۰۵" onerror="this.remove()">
+        <i class="fa-solid fa-gear fallback-icon"></i>
+      </div>
+      <div class="product-info">
+        <h3>واشر سرسیلندر پژو ۴۰۵</h3>
+        <span class="price empty">قیمت: 2000میلون</span>
+        <a href="https://wa.me/989144627059" class="btn-buy" target="_blank"><i class="fa-brands fa-whatsapp"></i> ثبت سفارش (واتساپ)</a>
+      </div>
+    </div>
+
+    <!-- ۵ -->
+    <div class="product-card">
+      <div class="product-img-wrap">
+        <img src="images/peugeot-405-dual.jpg" alt="واشر سرسیلندر پژو ۴۰۵ دوگانه‌سوز" onerror="this.remove()">
+        <i class="fa-solid fa-gear fallback-icon"></i>
+      </div>
+      <div class="product-info">
+        <h3>واشر سرسیلندر پژو ۴۰۵ دوگانه‌سوز</h3>
+        <span class="price empty">قیمت: —</span>
+        <a href="https://wa.me/989144627059" class="btn-buy" target="_blank"><i class="fa-brands fa-whatsapp"></i> ثبت سفارش (واتساپ)</a>
+      </div>
+    </div>
+
+    <!-- ۶ -->
+    <div class="product-card">
+      <div class="product-img-wrap">
+        <img src="images/peugeot-pars-xu7.jpg" alt="واشر سرسیلندر پژو پارس XU7" onerror="this.remove()">
+        <i class="fa-solid fa-gear fallback-icon"></i>
+      </div>
+      <div class="product-info">
+        <h3>واشر سرسیلندر پژو پارس XU7</h3>
+        <span class="price empty">قیمت: —</span>
+        <a href="https://wa.me/989144627059" class="btn-buy" target="_blank"><i class="fa-brands fa-whatsapp"></i> ثبت سفارش (واتساپ)</a>
+      </div>
+    </div>
+
+    <!-- ۷ -->
+    <div class="product-card">
+      <div class="product-img-wrap">
+        <img src="images/peugeot-pars-tu5.jpg" alt="واشر سرسیلندر پژو پارس TU5" onerror="this.remove()">
+        <i class="fa-solid fa-gear fallback-icon"></i>
+      </div>
+      <div class="product-info">
+        <h3>واشر سرسیلندر پژو پارس TU5</h3>
+        <span class="price empty">قیمت: —</span>
+        <a href="https://wa.me/989144627059" class="btn-buy" target="_blank"><i class="fa-brands fa-whatsapp"></i> ثبت سفارش (واتساپ)</a>
+      </div>
+    </div>
+
+    <!-- ۸ -->
+    <div class="product-card">
+      <div class="product-img-wrap">
+        <img src="images/samand-ef7.jpg" alt="واشر سرسیلندر سمند EF7" onerror="this.remove()">
+        <i class="fa-solid fa-gear fallback-icon"></i>
+      </div>
+      <div class="product-info">
+        <h3>واشر سرسیلندر سمند EF7</h3>
+        <span class="price empty">قیمت: —</span>
+        <a href="https://wa.me/989144627059" class="btn-buy" target="_blank"><i class="fa-brands fa-whatsapp"></i> ثبت سفارش (واتساپ)</a>
+      </div>
+    </div>
+
+    <!-- ۹ -->
+    <div class="product-card">
+      <div class="product-img-wrap">
+        <img src="images/samand-lx.jpg" alt="واشر سرسیلندر سمند LX" onerror="this.remove()">
+        <i class="fa-solid fa-gear fallback-icon"></i>
+      </div>
+      <div class="product-info">
+        <h3>واشر سرسیلندر سمند LX</h3>
+        <span class="price empty">قیمت: —</span>
+        <a href="https://wa.me/989144627059" class="btn-buy" target="_blank"><i class="fa-brands fa-whatsapp"></i> ثبت سفارش (واتساپ)</a>
+      </div>
+    </div>
+
+    <!-- ۱۰ -->
+    <div class="product-card">
+      <div class="product-img-wrap">
+        <img src="images/dena.jpg" alt="واشر سرسیلندر دنا" onerror="this.remove()">
+        <i class="fa-solid fa-gear fallback-icon"></i>
+      </div>
+      <div class="product-info">
+        <h3>واشر سرسیلندر دنا</h3>
+        <span class="price empty">قیمت: —</span>
+        <a href="https://wa.me/989144627059" class="btn-buy" target="_blank"><i class="fa-brands fa-whatsapp"></i> ثبت سفارش (واتساپ)</a>
+      </div>
+    </div>
+
+    <!-- ۱۱ -->
+    <div class="product-card">
+      <div class="product-img-wrap">
+        <img src="images/dena-plus.jpg" alt="واشر سرسیلندر دنا پلاس" onerror="this.remove()">
+        <i class="fa-solid fa-gear fallback-icon"></i>
+      </div>
+      <div class="product-info">
+        <h3>واشر سرسیلندر دنا پلاس</h3>
+        <span class="price empty">قیمت: —</span>
+        <a href="https://wa.me/989144627059" class="btn-buy" target="_blank"><i class="fa-brands fa-whatsapp"></i> ثبت سفارش (واتساپ)</a>
+      </div>
+    </div>
+
+    <!-- ۱۲ -->
+    <div class="product-card">
+      <div class="product-img-wrap">
+        <img src="images/rana.jpg" alt="واشر سرسیلندر رانا" onerror="this.remove()">
+        <i class="fa-solid fa-gear fallback-icon"></i>
+      </div>
+      <div class="product-info">
+        <h3>واشر سرسیلندر رانا</h3>
+        <span class="price empty">قیمت: —</span>
+        <a href="https://wa.me/989144627059" class="btn-buy" target="_blank"><i class="fa-brands fa-whatsapp"></i> ثبت سفارش (واتساپ)</a>
+      </div>
+    </div>
+    <!-- ۱۳ -->
+    <div class="product-card">
+      <div class="product-img-wrap">
+        <img src="images/rana-plus.jpg" alt="واشر سرسیلندر رانا پلاس" onerror="this.remove()">
+        <i class="fa-solid fa-gear fallback-icon"></i>
+      </div>
+      <div class="product-info">
+        <h3>واشر سرسیلندر رانا پلاس</h3>
+        <span class="price empty">قیمت: —</span>
+        <a href="https://wa.me/989144627059" class="btn-buy" target="_blank"><i class="fa-brands fa-whatsapp"></i> ثبت سفارش (واتساپ)</a>
+      </div>
+    </div>
+
+    <!-- ۱۴ -->
+    <div class="product-card">
+      <div class="product-img-wrap">
+        <img src="images/tibba.jpg" alt="واشر سرسیلندر تیبا" onerror="this.remove()">
+        <i class="fa-solid fa-gear fallback-icon"></i>
+      </div>
+      <div class="product-info">
+        <h3>واشر سرسیلندر تیبا</h3>
+        <span class="price empty">قیمت: —</span>
+        <a href="https://wa.me/989144627059" class="btn-buy" target="_blank"><i class="fa-brands fa-whatsapp"></i> ثبت سفارش (واتساپ)</a>
+      </div>
+    </div>
+
+    <!-- ۱۵ -->
+    <div class="product-card">
+      <div class="product-img-wrap">
+        <img src="images/tibba-2.jpg" alt="واشر سرسیلندر تیبا ۲" onerror="this.remove()">
+        <i class="fa-solid fa-gear fallback-icon"></i>
+      </div>
+      <div class="product-info">
+        <h3>واشر سرسیلندر تیبا ۲</h3>
+        <span class="price empty">قیمت: —</span>
+        <a href="https://wa.me/989144627059" class="btn-buy" target="_blank"><i class="fa-brands fa-whatsapp"></i> ثبت سفارش (واتساپ)</a>
+      </div>
+    </div>
+
+    <!-- ۱۶ -->
+    <div class="product-card">
+      <div class="product-img-wrap">
+        <img src="images/saina.jpg" alt="واشر سرسیلندر ساینا" onerror="this.remove()">
+        <i class="fa-solid fa-gear fallback-icon"></i>
+      </div>
+      <div class="product-info">
+        <h3>واشر سرسیلندر ساینا</h3>
+        <span class="price empty">قیمت: —</span>
+        <a href="https://wa.me/989144627059" class="btn-buy" target="_blank"><i class="fa-brands fa-whatsapp"></i> ثبت سفارش (واتساپ)</a>
+      </div>
+    </div>
+
+    <!-- ۱۷ -->
+    <div class="product-card">
+      <div class="product-img-wrap">
+        <img src="images/quick.jpg" alt="واشر سرسیلندر کوییک" onerror="this.remove()">
+        <i class="fa-solid fa-gear fallback-icon"></i>
+      </div>
+      <div class="product-info">
+        <h3>واشر سرسیلندر کوییک</h3>
+        <span class="price empty">قیمت: —</span>
+        <a href="https://wa.me/989144627059" class="btn-buy" target="_blank"><i class="fa-brands fa-whatsapp"></i> ثبت سفارش (واتساپ)</a>
+      </div>
+    </div>
+
+    <!-- ۱۸ -->
+    <div class="product-card">
+      <div class="product-img-wrap">
+        <img src="images/renault-l90.jpg" alt="واشر سرسیلندر رنو ال ۹۰" onerror="this.remove()">
+        <i class="fa-solid fa-gear fallback-icon"></i>
+      </div>
+      <div class="product-info">
+        <h3>واشر سرسیلندر رنو ال ۹۰</h3>
+        <span class="price empty">قیمت: —</span>
+        <a href="https://wa.me/989144627059" class="btn-buy" target="_blank"><i class="fa-brands fa-whatsapp"></i> ثبت سفارش (واتساپ)</a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- فوتر -->
+<footer id="contact">
+  <p>© ۱۴۰۴ تمامی حقوق برای <strong>فرانس واشر</strong> محفوظ است.</p>
+  <p style="margin-top: 10px;">آدرس: آذربایجان شرقی، تبریز، سهند | تلفن: ۰۹۱۴۴۶۲۷۰۵۹</p>
+
+  <div class="social-icons">
+    <a href="https://wa.me/989144627059" target="_blank"><i class="fa-brands fa-whatsapp"></i></a>
+    <a href="https://instagram.com/washerorginal" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+    <a href="tel:09144627059"><i class="fa-solid fa-phone"></i></a>
+  </div>
+</footer>
+
+</body>
+</html>
